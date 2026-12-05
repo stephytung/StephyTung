@@ -17,4 +17,4 @@
 
 [![Shelfmates](shelfmates-demo.gif)](https://shelfmates-alpha.vercel.app)
 
-📖 [**Shelfmates**](https://github.com/StephyTung/shelfmates)（X 上 1,500+ 次浏览）- 一个有品味的书架社区。遇见你的同类，那些和你划过同一句话的人。开源。
+📖 [**Shelfmates**](https://github.com/stephytung/shelfmates)（X 上 1,500+ 次浏览）- 一个有品味的书架社区。遇见你的同类，那些和你划过同一句话的人。开源。
