@@ -15,6 +15,6 @@ The gap between an idea and a real product used to be a skill. With coding agent
 
 ## 📚 Latest: Shelfmates
 
-[![Shelfmates](https://raw.githubusercontent.com/StephyTung/shelfmates/main/og.png)](https://shelfmates-alpha.vercel.app)
+[![Shelfmates](shelfmates-demo.gif)](https://shelfmates-alpha.vercel.app)
 
 📖 [**Shelfmates**](https://github.com/StephyTung/shelfmates) (1,500+ views on X) - A tasteful bookshelf community. Meet your circle, the people who underlined the same line. Open source.
